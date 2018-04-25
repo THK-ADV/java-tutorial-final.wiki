@@ -28,7 +28,7 @@
 | 1.325      | Innovationsraum     |
 | 3.231      | Büro Professor Kohls |
 | 2.244      | MI-Computerpool      |
-| 0.402      | Steinmüller Hörsaal  |
+| 0.402      | Ferchau Saal  |
 
 ## Inventar-Gegenstand
 | Name       |
