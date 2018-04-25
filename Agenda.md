@@ -20,17 +20,17 @@
         4. [ ] `Raum.java`
         5. [ ] `Gebäude.java`
     2. [ ] Ergänzen von Methoden
-        1. [ ] `Adresse.java`
+        1. `Adresse.java`
             1. [ ] `public String getDruckAdresse()`
-        2. [ ] `Person.java`
+        2. `Person.java`
             1. [ ] `public String getVollenNamen()`
             2. [ ] `public int getAlter()`
-        3. [ ] `InventarGegenstand.java`
+        3. `InventarGegenstand.java`
             1. [ ] `isGleicherGegenstand(Inventargegenstand gegenstand)`
-        4. [ ] `Raum.java`
+        4. `Raum.java`
             1. [ ] `public boolean beinhaltet(Inventargegenstand gegenstand)`
             2. [ ] `public String getVolleRaumBezeichnung()`
-        5. [ ] `Gebäude.java`
+        5. `Gebäude.java`
             1. [ ] `public String[] getAlleRaumNummern()`
             2. [ ] `public boolean beinhaltet(Raum raum)`
     3. [ ] Verwendung der Klassen
