@@ -25,7 +25,7 @@
 ## Raum
 | Raumnummer | Name                 |
 |------------|----------------------|
-| 1.325      | Innovations-Raum     |
+| 1.325      | Innovationsraum     |
 | 3.231      | Büro Professor Kohls |
 | 2.244      | MI-Computerpool      |
 | 0.402      | Steinmüller Hörsaal  |
