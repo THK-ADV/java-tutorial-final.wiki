@@ -33,7 +33,7 @@
         5. `Gebäude.java`
             1. [ ] `public String[] getAlleRaumNummern()`
             2. [ ] `public boolean beinhaltet(Raum raum)`
-    3. [ ] Verwendung der Klassen
+    3. [ ] Einzelarbeit
         1. [ ] Erstelle die Person "Paul"
         2. [ ] Gebe die Adresse von "Paul" in die Konsole aus
         3. [ ] Erstelle den Raum "Innovationsraum" und füge ihm den Inventargegenstand "Beamer" hinzu
