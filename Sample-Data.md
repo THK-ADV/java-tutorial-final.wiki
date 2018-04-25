@@ -1,5 +1,3 @@
-# Sample Data
-
 ## Person
 | Vorname | Nachname | Geburtsdatum |
 |---------|----------|--------------|
