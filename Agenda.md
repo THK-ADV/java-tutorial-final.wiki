@@ -34,4 +34,8 @@
             1. `public String[] getAlleRaumNummern()`
             2. `public boolean beinhaltet(Raum raum)`
     3. Verwendung der Klassen
-        1. 
+        1. Erstelle die Person "Paul"
+        1. Gebe die Adresse von "Paul" in die Konsole aus
+        3. Erstelle den Raum "Innovationsraum" und füge ihm den Inventargegenstand "Beamer" hinzu
+        2. Zeige in der Konsole die volle Bezeichnung vom "Innovationsraum" an
+        3. Überprüfe ob der Raum "Innovationsraum" einen "Beamer" hat
