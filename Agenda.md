@@ -1,3 +1,6 @@
+## Thema
+Im Rahmen des Tutoriums werden die Objektorientierung sowie die Grundlagen von Java anhand der Hochschule trainiert. Hierzu werden einige Objekte, die in der Hochschule zu finden sind, als Java-Objekte implementiert. 
+
 ## Tag 1 (30.04.2018)
 1.  [ ] Organisatorisches
     1. [ ] Ablauf
