@@ -33,3 +33,5 @@
         5. `Gebäude.java`
             1. `public String[] getAlleRaumNummern()`
             2. `public boolean beinhaltet(Raum raum)`
+    3. Verwendung der Klassen
+        1. 
